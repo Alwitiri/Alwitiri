@@ -1,16 +1,25 @@
-## Hi there 👋
+***Hi, I'm Alwin Joseph 👋***
 
-<!--
-**Alwitiri/Alwitiri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer building web apps with **Next.js, TypeScript, and Firebase**. Based in Coimbatore, India.
 
-Here are some ideas to get you started:
+**Open to internships and entry-level opportunities.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I like working on the parts most tutorials skip — auth flows, payment webhooks, security rules, and the edge cases that only show up in production.
+
+---
+
+#### What I work with
+
+- **Frontend** — Next.js 14 (App Router), React, TypeScript, Tailwind CSS
+- **Backend** — Firebase (Auth, Firestore, Storage), Node.js, REST APIs
+- **Payments** — Razorpay integration, HMAC webhook verification, server-priced checkout
+- **Deploy** — Vercel, Firebase Hosting
+
+#### Featured project
+
+**[abdulla-sports](https://github.com/Alwitiri/abdulla-sports)** — a production-ready e-commerce store built for a real sports retailer in the Nilgiris. Razorpay checkout (UPI, cards, COD), Firebase Auth with Google sign-in, admin dashboard, and a security model that verifies prices server-side and validates webhook signatures.
+
+#### Reach me
+
+- 📧 alwinjosephm20@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/alwin-joseph-66ba06249/)
